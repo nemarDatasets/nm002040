@@ -1,0 +1,29 @@
+{
+  "Name": "Shining new light on sensory brain activation and physiological measurement in seals using wearable optical technology",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "McKnight, J. Chris",
+    "Ruesch, Alexander",
+    "Bennett, Kimberley",
+    "Bronkhorst, Mathijs",
+    "Balfour, Steve",
+    "Moss, Simon",
+    "Milne, Ryan",
+    "Tyack, Peter",
+    "Kainerstorfer, Jana",
+    "Hastie, Gordon D."
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://doi.org/10.6084/m9.figshare.14207933.v1",
+      "DOI": "10.6084/m9.figshare.14207933.v1",
+      "Version": "1"
+    }
+  ],
+  "Version": "1.0.0",
+  "EthicsApprovals": [
+    "exempt: Publicly released open-access neurophysiology dataset; no additional institutional review required for secondary redistribution."
+  ]
+}

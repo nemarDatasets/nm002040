@@ -1,0 +1,10 @@
+{
+  "TaskName": "tactile",
+  "SamplingFrequency": 10.0,
+  "NIRSChannelCount": 56,
+  "NIRSSourceOptodeCount": 16,
+  "NIRSDetectorOptodeCount": 8,
+  "RecordingDuration": 390.0,
+  "RecordingType": "continuous",
+  "Manufacturer": "n/a"
+}

@@ -1,0 +1,10 @@
+{
+  "TaskName": "visual",
+  "SamplingFrequency": 10.0,
+  "NIRSChannelCount": 56,
+  "NIRSSourceOptodeCount": 16,
+  "NIRSDetectorOptodeCount": 8,
+  "RecordingDuration": 3110.1,
+  "RecordingType": "continuous",
+  "Manufacturer": "n/a"
+}
