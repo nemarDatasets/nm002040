@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Shining new light on sensory brain activation and physiological measurement in seals using wearable optical technology",
-  "description": "Raw wearable functional near-infrared spectroscopy (fNIRS) recordings of whisker stimulation in five juvenile grey seals (Halichoerus grypus), with two tactile runs per animal. Data were acquired with a wearable optical system to measure sensory brain activation and physiological responses, and are converted to SNIRF with BIDS events. The visual and acoustic recordings from the original deposit remain on Figshare.",
-  "methods_description": "Recordings were acquired with an Artinis Brite24 fNIRS system sampled at 10 Hz, with 16 sources and 8 detectors forming 28 channel pairs at two wavelengths (758 and 839.5 nm in the source files). Whisker stimulation was marked by event markers (L and R) in each run.",
+  "description": "Raw wearable functional near-infrared spectroscopy (fNIRS) recordings of whisker (tactile) stimulation in five juvenile grey seals (Halichoerus grypus), with two runs per animal. Data were acquired with a wearable Artinis Brite24 system and converted to SNIRF with intensity matrices, probe layout and stimulus markers. The visual and acoustic recordings from the original study remain on Figshare.",
+  "methods_description": "Recordings were acquired with an Artinis Medical Systems Brite24 fNIRS system sampled at 10 Hz, using 16 sources, 8 detectors and 28 pairs at two wavelengths (758 and 839.5 nm), yielding 56 intensity channels per recording. Whisker stimulation was marked with event markers. The ten tactile Homer .nirs files were converted to SNIRF.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -37,9 +37,6 @@
     },
     {
       "term": "Halichoerus grypus"
-    },
-    {
-      "term": "whisker stimulation"
     },
     {
       "term": "tactile stimulation"
@@ -81,7 +78,7 @@
     "nirs"
   ],
   "sizes": [
-    "60.53 MB (31 files)"
+    "76.37 MB (41 files)"
   ],
   "formats": [
     ".html",
@@ -91,6 +88,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "a583346e3da277a6b6d52426306f8a0829fa4d93be0373265e0ebd46b611c0ac",
-  "name": "Shining new light on sensory brain activation and physiological measurement in seals using wearable optical technology"
+  "source_hash": "6b39b8c86dc5fbcb247beb2940f03ef3ebc52e287428bf51b1a3132e7e05c532"
 }
