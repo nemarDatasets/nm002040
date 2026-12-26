@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Shining new light on sensory brain activation and physiological measurement in seals using wearable optical technology",
-  "description": "Wearable functional near-infrared spectroscopy (fNIRS) recordings from five juvenile grey seals (Halichoerus grypus), collected during tactile (whisker), visual (torchlight) and acoustic stimulation. The dataset holds 29 recordings converted from Homer .nirs files to SNIRF. Ten tactile recordings are paired by animal, while the visual and acoustic recordings have no documented animal assignment and are kept separately as unassigned source data.",
-  "methods_description": "Recordings were acquired with an Artinis Brite24 fNIRS system sampled at 10 Hz, with 16 sources and 8 detectors forming 28 channel pairs at two wavelengths (758 and 839.5 nm). Whisker tactile, torchlight visual and acoustic stimuli were presented to juvenile grey seals, and stimulus markers were retained. Homer intensity matrices were converted to SNIRF.",
+  "description": "Wearable functional near-infrared spectroscopy (fNIRS) recordings from juvenile grey seals (Halichoerus grypus), collected to measure sensory-evoked brain activation and physiological signals. This BIDS conversion contains ten tactile (whisker stimulation) recordings paired across five animals, with two runs per animal. Visual and acoustic recordings lack animal assignments and are not included.",
+  "methods_description": "Recordings were acquired with an Artinis Brite24 fNIRS system sampled at 10 Hz, with 16 sources and 8 detectors forming 28 channel pairs at two wavelengths (758 and 839.5 nm in the source files). Homer .nirs intensity matrices were converted to SNIRF, retaining intensity data, probe layout and stimulus markers. Whisker stimulation markers are included as events.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -39,13 +39,13 @@
       "term": "Halichoerus grypus"
     },
     {
-      "term": "sensory stimulation"
+      "term": "wearable neuroimaging"
     },
     {
-      "term": "wearable optical technology"
+      "term": "tactile stimulation"
     },
     {
-      "term": "marine mammals"
+      "term": "sensory processing"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
@@ -91,5 +91,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "5f25555334718e9f109d380c6438f559ca882c4966f52c3a35b58f22ce2fa8c5"
+  "source_hash": "3289257584b38c70967d56219a7bafc5dc9afc1a0c1e13d6ce6a3027fbb9b1e8"
 }
