@@ -1,3 +1,6 @@
+1.0.2	2026-12-26
+  - Remove unassigned visual and acoustic runs from sourcedata/unassigned/ (available upstream on Figshare 14207933.v1); retain all 10 paired tactile BIDS recordings.
+
 1.0.1	2026-12-26
   - Pair tactile runs by seal and preserve visual and acoustic runs separately without assigning animals.
   - Document instrumentation, animal licensing and source coverage. Correct coordinate units and replace run-based subject tags. Refresh NeuralReport for the paired recordings.

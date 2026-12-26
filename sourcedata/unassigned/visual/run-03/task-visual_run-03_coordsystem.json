@@ -1,5 +1,0 @@
-{
-  "NIRSCoordinateSystem": "Other",
-  "NIRSCoordinateUnits": "mm",
-  "NIRSCoordinateSystemDescription": "Planar source and detector layout in the Homer probe frame. The third coordinate is zero in SNIRF and omitted as n/a in the optode table."
-}
