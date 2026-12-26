@@ -22,8 +22,12 @@
       "Version": "1"
     }
   ],
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "EthicsApprovals": [
-    "exempt: Publicly released open-access neurophysiology dataset; no additional institutional review required for secondary redistribution."
-  ]
+    "Procedures for capture, handling and housing of animals conformed to the Animals (Scientific Procedures) Act 1986, under the Sea Mammal Research Units' Home Office licence (no. 70/7806) and were performed by personnel deemed competent under EU directive of the protection of animals used for scientific purposes."
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1098/rstb.2020.0224"
+  ],
+  "Description": "Wearable fNIRS in five juvenile grey seals. Ten tactile recordings are paired by animal. Ten visual and nine acoustic recordings lack animal assignments and are preserved separately in sourcedata/unassigned/."
 }

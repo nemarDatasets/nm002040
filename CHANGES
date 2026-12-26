@@ -1,2 +1,6 @@
-1.0.0 2026-12-17
+1.0.1	2026-12-26
+  - Pair tactile runs by seal and preserve visual and acoustic runs separately without assigning animals.
+  - Document instrumentation, animal licensing and source coverage. Correct coordinate units and replace run-based subject tags. Refresh NeuralReport for the paired recordings.
+
+1.0.0	2026-12-17
   - Initial BIDS conversion from https://doi.org/10.6084/m9.figshare.14207933.v1

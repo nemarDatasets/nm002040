@@ -1,0 +1,8 @@
+{
+  "participant_id": {
+    "Description": "Stable identifier for one grey seal across both tactile runs."
+  },
+  "species": {
+    "Description": "Scientific name of the animal species reported in the study."
+  }
+}

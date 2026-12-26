@@ -6,5 +6,12 @@
   "NIRSDetectorOptodeCount": 8,
   "RecordingDuration": 392.4,
   "RecordingType": "continuous",
-  "Manufacturer": "n/a"
+  "Manufacturer": "Artinis Medical Systems BV",
+  "ManufacturersModelName": "Brite24",
+  "TaskDescription": "Manual stimulation of the vibrissae",
+  "SoftwareVersions": "Oxysoft 3.2.51.2",
+  "SourceType": "LED",
+  "DetectorType": "photodiode",
+  "InstitutionName": "University of St Andrews",
+  "InstitutionalDepartmentName": "Sea Mammal Research Unit"
 }

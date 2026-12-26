@@ -1,0 +1,17 @@
+{
+  "TaskName": "visual",
+  "SamplingFrequency": 10.0,
+  "NIRSChannelCount": 56,
+  "NIRSSourceOptodeCount": 16,
+  "NIRSDetectorOptodeCount": 8,
+  "RecordingDuration": 287.2,
+  "RecordingType": "continuous",
+  "Manufacturer": "Artinis Medical Systems BV",
+  "ManufacturersModelName": "Brite24",
+  "TaskDescription": "Torchlight exposure",
+  "SoftwareVersions": "Oxysoft 3.2.51.2",
+  "SourceType": "LED",
+  "DetectorType": "photodiode",
+  "InstitutionName": "University of St Andrews",
+  "InstitutionalDepartmentName": "Sea Mammal Research Unit"
+}

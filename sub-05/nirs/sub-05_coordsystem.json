@@ -1,5 +1,5 @@
 {
   "NIRSCoordinateSystem": "Other",
-  "NIRSCoordinateUnits": "n/a",
-  "NIRSCoordinateSystemDescription": "Flat 2-D probe layout (x, y; z absent) stored in the source file; coordinate frame reported as Other."
+  "NIRSCoordinateUnits": "cm",
+  "NIRSCoordinateSystemDescription": "Planar source and detector layout in the Homer probe frame. The third coordinate is zero in SNIRF and omitted as n/a in the optode table."
 }
