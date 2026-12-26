@@ -1,20 +1,58 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Shining new light on sensory brain activation and physiological measurement in seals using wearable optical technology",
+  "description": "Wearable functional near-infrared spectroscopy (fNIRS) recordings from five juvenile grey seals (Halichoerus grypus), collected during tactile (whisker), visual (torchlight) and acoustic stimulation. The dataset holds 29 recordings converted from Homer .nirs files to SNIRF. Ten tactile recordings are paired by animal, while the visual and acoustic recordings have no documented animal assignment and are kept separately as unassigned source data.",
+  "methods_description": "Recordings were acquired with an Artinis Brite24 fNIRS system sampled at 10 Hz, with 16 sources and 8 detectors forming 28 channel pairs at two wavelengths (758 and 839.5 nm). Whisker tactile, torchlight visual and acoustic stimuli were presented to juvenile grey seals, and stimulus markers were retained. Homer intensity matrices were converted to SNIRF.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
-    "McKnight, J. Chris": {},
+    "McKnight, J. Chris": {
+      "orcid": "0000-0002-3872-4886"
+    },
     "Ruesch, Alexander": {},
     "Bennett, Kimberley": {
       "orcid": "0000-0003-2168-6112"
     },
-    "Bronkhorst, Mathijs": {},
+    "Bronkhorst, Mathijs": {
+      "orcid": "0000-0002-0410-0303"
+    },
     "Balfour, Steve": {},
     "Moss, Simon": {},
     "Milne, Ryan": {},
-    "Tyack, Peter": {},
+    "Tyack, Peter": {
+      "orcid": "0000-0002-8409-4790"
+    },
     "Kainerstorfer, Jana": {},
-    "Hastie, Gordon D.": {}
+    "Hastie, Gordon D.": {
+      "orcid": "0000-0002-9773-2755"
+    }
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "grey seal"
+    },
+    {
+      "term": "Halichoerus grypus"
+    },
+    {
+      "term": "sensory stimulation"
+    },
+    {
+      "term": "wearable optical technology"
+    },
+    {
+      "term": "marine mammals"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.14207933.v1",
@@ -30,16 +68,18 @@
       "identifier": "https://nemar.org/dataset/nm002040",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1098/rstb.2020.0224",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Shining new light on sensory brain activation and physiological measurement in seals using wearable optical technology",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "60.53 MB (31 files)"
   ],
@@ -48,31 +88,8 @@
     ".json",
     ".md",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "description": "Wearable functional near-infrared spectroscopy (fNIRS) recordings from seals exposed to visual, acoustic, and tactile stimulation, used to measure sensory brain activation and physiological responses. The dataset contains 29 recordings from 24 animals, converted from Homer2 .nirs files to BIDS-NIRS SNIRF format with sanitized metadata.",
-  "methods_description": "fNIRS was recorded at 10 Hz with 56 channels (16 sources, 8 detectors) using wearable optical technology during visual, acoustic, and tactile stimulation tasks. Original Homer2 .nirs files were converted to SNIRF, with subject identifiers and dates anonymized.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "seals"
-    },
-    {
-      "term": "sensory stimulation"
-    },
-    {
-      "term": "wearable optical technology"
-    },
-    {
-      "term": "marine mammals"
-    }
-  ],
-  "source_hash": "5706d37fdb1f01119d1af26199732a62e53cfecd9fdec28ff3480fa6ff6a6189"
+  "source_hash": "5f25555334718e9f109d380c6438f559ca882c4966f52c3a35b58f22ce2fa8c5"
 }
