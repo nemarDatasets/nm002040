@@ -1,6 +1,6 @@
 # Shining new light on sensory brain activation and physiological measurement in seals using wearable optical technology
 
-This raw fNIRS dataset contains 29 recordings from a study of five juvenile grey seals (*Halichoerus grypus*). Ten tactile recordings can be paired by animal. The other 19 recordings have a task and run number but no documented animal assignment.
+This raw fNIRS dataset contains ten tactile recordings from five juvenile grey seals (*Halichoerus grypus*). Each seal contributed two runs of whisker stimulation.
 
 ## Source
 
@@ -8,13 +8,11 @@ McKnight and colleagues deposited [Figshare version 1](https://doi.org/10.6084/m
 
 ## Recording scope and identity
 
-The 10 paired tactile Homer .nirs intensity matrices were converted to SNIRF. The 10 visual and 9 acoustic runs lack animal-ID keys and remain available upstream on Figshare. The archive's analysis script (fNIRSAnalysis.asv) and outlier table (outlier.xlsx) remain on Figshare. This conversion retains the intensity data, probe layout and stimulus markers. It excludes Homer processing results and auxiliary arrays.
+Of the 29 Homer .nirs files on Figshare, this conversion includes the ten tactile recordings. It preserves their intensity matrices, probe layout and stimulus markers in SNIRF. Homer processing results, auxiliary arrays, the analysis script (fNIRSAnalysis.asv) and the outlier table (outlier.xlsx) are excluded.
 
-- **Tactile** — The source filenames identify five animals with two repeated runs each. Each animal has one stable subject label in participants.tsv and one directory containing both task-tactile runs (01 and 02). The experiment stimulated the whiskers. L and R retain the source marker convention without assigning anatomical laterality.
-- **Visual** — Ten task-visual runs (01–10) on Figshare record torchlight stimulation; they are not included here because they lack animal-ID keys.
-- **Acoustic** — Nine task-acoustic runs (01–09) on Figshare record sound presentation; they are not included here because they lack animal-ID keys.
+The tactile filenames identify the same five animals across two runs. Each row of participants.tsv represents one seal. Both recordings for that seal share one subject directory. The label `task-tactile` denotes whisker stimulation and `run-01` and `run-02` follow the source run numbers. The events tables preserve the original marker spelling, including L and R, without inferring which side of the animal was stimulated.
 
-The visual and acoustic filenames number recordings within each task. The source files, analysis materials and paper provide no key linking these numbers to individual seals. Only the ten paired tactile recordings are included in this BIDS dataset and NeuralReport.
+The other 19 recordings remain on Figshare. The ten visual runs (torchlight) and nine acoustic runs (sound) are numbered within each task. The available source materials do not link those run numbers to individual seals. These runs are excluded from the BIDS tree and NeuralReport.
 
 ## Acquisition and conversion
 
