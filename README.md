@@ -25,3 +25,7 @@ The 10 included tactile recordings span 0.9432 hours in total. SNIRF dates and c
 The paper's Ethics section states
 
 > Procedures for capture, handling and housing of animals conformed to the Animals (Scientific Procedures) Act 1986, under the Sea Mammal Research Units' Home Office licence (no. 70/7806) and were performed by personnel deemed competent under EU directive of the protection of animals used for scientific purposes.
+
+## Recording Setup
+
+Each SNIRF recording contains 56 channels per recording.
