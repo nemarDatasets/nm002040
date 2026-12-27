@@ -29,5 +29,6 @@
   "ReferencesAndLinks": [
     "https://doi.org/10.1098/rstb.2020.0224"
   ],
-  "Description": "Raw wearable fNIRS recordings of whisker stimulation in five juvenile grey seals, with two tactile runs per animal. The ten visual and nine acoustic recordings remain on Figshare because their filenames identify runs only."
+  "Description": "Raw wearable fNIRS recordings of whisker stimulation in five juvenile grey seals, with two tactile runs per animal. The ten visual and nine acoustic recordings remain on Figshare because their filenames identify runs only.",
+  "DatasetDOI": "10.82901/nemar.nm002040"
 }
