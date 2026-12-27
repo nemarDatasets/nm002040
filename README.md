@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm002040-blue)](https://doi.org/10.82901/nemar.nm002040)
+
 # Shining new light on sensory brain activation and physiological measurement in seals using wearable optical technology
 
 This raw fNIRS dataset contains ten tactile recordings from five juvenile grey seals (*Halichoerus grypus*). Each seal contributed two runs of whisker stimulation.
