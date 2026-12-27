@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Shining new light on sensory brain activation and physiological measurement in seals using wearable optical technology",
-  "description": "Raw wearable functional near-infrared spectroscopy (fNIRS) recordings of whisker (tactile) stimulation in five juvenile grey seals (Halichoerus grypus), with two runs per animal. Data were acquired with a wearable Artinis Brite24 system and converted to SNIRF with intensity matrices, probe layout and stimulus markers. The visual and acoustic recordings from the original study remain on Figshare.",
-  "methods_description": "Recordings were acquired with an Artinis Medical Systems Brite24 fNIRS system sampled at 10 Hz, using 16 sources, 8 detectors and 28 pairs at two wavelengths (758 and 839.5 nm), yielding 56 intensity channels per recording. Whisker stimulation was marked with event markers. The ten tactile Homer .nirs files were converted to SNIRF.",
+  "description": "Raw wearable functional near-infrared spectroscopy (fNIRS) recordings of whisker (tactile) stimulation in five juvenile grey seals (Halichoerus grypus), with two runs per animal. Data were acquired with an Artinis Brite24 system at 10 Hz and converted to SNIRF with probe layouts and stimulus markers. The dataset supports study of sensory brain activation and physiological measurement in marine mammals using wearable optical technology.",
+  "methods_description": "fNIRS was recorded with an Artinis Medical Systems Brite24 at 10 Hz, with 16 sources, 8 detectors and 28 pairs at two wavelengths (758 and 839.5 nm in the source files), giving 56 intensity traces per recording. Whisker stimulation markers were stored in events tables. The ten tactile recordings total about 0.94 hours.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -42,12 +42,13 @@
       "term": "tactile stimulation"
     },
     {
-      "term": "wearable optical technology"
+      "term": "whisker stimulation"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "wearable neuroimaging"
+    },
+    {
+      "term": "marine mammals"
     }
   ],
   "related_identifiers": [
@@ -78,7 +79,7 @@
     "nirs"
   ],
   "sizes": [
-    "76.37 MB (41 files)"
+    "15.84 MB (11 files)"
   ],
   "formats": [
     ".html",
@@ -88,5 +89,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "6b39b8c86dc5fbcb247beb2940f03ef3ebc52e287428bf51b1a3132e7e05c532"
+  "source_hash": "1f2c535f13276343d4c3e5c2a2af936da869f68b87a2c8e072ee2e0646b9d250"
 }
